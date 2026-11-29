@@ -1,5 +1,1 @@
-{
-  "status": "error",
-  "updated": "2026-11-29T19:50:07.416Z",
-  "message": "fetch failed"
-}
+{"status":"ok","updated":"2026-11-29T19:55:03.079Z","byTrip":{"590_509_261117":{"isCanceled":false,"isAtStop":false,"delayAvailable":false,"delayMinutes":null,"delaySeconds":null,"scheduled":"2026-11-29T22:13:00+01:00","predicted":"2026-11-29T22:13:00+01:00"}}}
