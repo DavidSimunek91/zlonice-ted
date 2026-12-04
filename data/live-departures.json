@@ -1,1 +1,1 @@
-{"status":"ok","updated":"2026-12-04T20:55:02.560Z","byTrip":{"590_174_261201":{"isCanceled":false,"isAtStop":false,"delayAvailable":true,"delayMinutes":0,"delaySeconds":58,"scheduled":"2026-12-04T22:45:00+01:00","predicted":"2026-12-04T22:45:58+01:00"}}}
+{"status":"ok","updated":"2026-12-04T21:01:00.497Z","byTrip":{"590_174_261201":{"isCanceled":false,"isAtStop":false,"delayAvailable":true,"delayMinutes":-6,"delaySeconds":-399,"scheduled":"2026-12-04T22:45:00+01:00","predicted":"2026-12-04T22:38:21+01:00"}}}
