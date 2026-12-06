@@ -1,7 +1,7 @@
 {
   "status": "ok",
-  "updated": "2026-12-06T09:20:05.764Z",
-  "sourceFile": "alert_cap_50_050931.xml",
+  "updated": "2026-12-06T09:30:42.322Z",
+  "sourceFile": "alert_cap_50_060923.xml",
   "hasActive": true,
   "alerts": [
     {
@@ -12,7 +12,7 @@
       "certainty": "Likely",
       "headline": null,
       "headlineEn": null,
-      "onset": "2026-12-05T10:29:57+01:00",
+      "onset": "2026-12-06T10:21:09+01:00",
       "expires": "2026-12-07T10:00:00+01:00",
       "web": "https://vystrahy-cr.chmi.cz/"
     }
