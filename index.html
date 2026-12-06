@@ -307,6 +307,8 @@ h1{font-weight:700;font-size:var(--fs-56);line-height:1.05;letter-spacing:-.01em
   #water{grid-column:span 5;}
   #obec{grid-column:1/-1;}
   #tradespeople{grid-column:1/-1;}
+  #food{grid-column:1/-1;}
+  main.page .food-list{display:grid;grid-template-columns:repeat(2,1fr);column-gap:32px;row-gap:0;}
 
   main.page .board-list{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;}
   main.page .trade-list{display:grid;grid-template-columns:repeat(2,1fr);column-gap:32px;row-gap:0;}
@@ -732,6 +734,39 @@ h1{font-weight:700;font-size:var(--fs-56);line-height:1.05;letter-spacing:-.01em
 .trade-more{display:block;width:100%;margin-top:.5rem;padding:.7rem;min-height:44px;border-radius:var(--r-btn);background:var(--surface);border:1px dashed var(--line);color:var(--green-text);font-weight:600;font-size:var(--fs-14);cursor:pointer;transition:border-color .15s ease,background-color .15s ease;}
 .trade-more:hover{border-color:var(--spruce);background:var(--spruce-soft);}
 
+/* restaurace v okolí */
+.food-tabs{display:inline-flex;gap:.3rem;padding:.25rem;border-radius:var(--r-pill);background:var(--surface);border:1px solid var(--line);margin:0 0 1rem;}
+.food-tab{min-height:40px;padding:.3rem 1rem;border-radius:var(--r-pill);border:0;background:transparent;color:var(--ink-soft);font:inherit;font-size:var(--fs-14);font-weight:600;cursor:pointer;}
+.food-tab.active{background:var(--spruce-soft);color:var(--green-text);}
+.food-controls{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;margin-bottom:.8rem;}
+.food-controls .trade-search{flex:1 1 220px;width:auto;margin:0;}
+.food-sort{height:48px;padding:0 .8rem;border-radius:var(--r-card);border:1px solid var(--line);background:var(--surface);color:var(--ink);font:inherit;font-size:var(--fs-14);}
+.food-filters{margin-bottom:.8rem;}
+.food-list{display:flex;flex-direction:column;}
+.food-row{display:flex;gap:.9rem;align-items:flex-start;padding:.75rem .6rem;margin:0 -.6rem;border-bottom:1px dashed var(--line);border-radius:var(--r-btn);}
+.food-row:last-child{border-bottom:none;}
+.food-row:hover{background:var(--bg-page);}
+.food-row-body{flex:1 1 auto;min-width:0;}
+.food-dish{font-size:var(--fs-16);font-weight:600;line-height:1.35;}
+.food-soup{display:inline-block;margin-left:.4rem;font-size:var(--fs-12);font-weight:600;padding:.05rem .45rem;border-radius:var(--r-pill);background:var(--sky-soft);color:var(--sky);vertical-align:middle;}
+.food-meta{font-size:var(--fs-14);color:var(--ink-soft);margin-top:.15rem;}
+.food-desc{font-size:var(--fs-14);color:var(--text-3);margin-top:.15rem;}
+.food-price{flex:0 0 auto;font-family:var(--font-sans);font-variant-numeric:tabular-nums;font-weight:700;font-size:var(--fs-16);white-space:nowrap;padding:.15rem .65rem;border-radius:var(--r-pill);background:var(--gold-soft);color:var(--ochre-text);}
+.food-subhead{margin:1.6rem 0 .8rem;padding-top:1.1rem;border-top:1px dashed var(--line);font-weight:600;font-size:var(--fs-16);}
+.food-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,260px),1fr));gap:.7rem;}
+.food-card{padding:.9rem 1rem;border:1px solid var(--line);border-radius:var(--r-card);background:var(--bg-page);display:flex;flex-direction:column;gap:.35rem;min-width:0;}
+.food-card-head{display:flex;justify-content:space-between;gap:.5rem;align-items:baseline;flex-wrap:wrap;}
+.food-card-head strong{font-size:var(--fs-16);}
+.food-card-place{font-size:var(--fs-12);color:var(--text-3);text-transform:uppercase;letter-spacing:.06em;}
+.food-card-addr{font-size:var(--fs-14);color:var(--ink-soft);}
+.food-card-status{font-size:var(--fs-14);}
+.food-card-status.ok{color:var(--green-text);}
+.food-card-status.warn{color:var(--warn);}
+.food-card-status.muted{color:var(--text-3);}
+.food-card-links{display:flex;flex-wrap:wrap;gap:.4rem;margin-top:.2rem;}
+.food-link{display:inline-flex;align-items:center;min-height:40px;padding:.2rem .75rem;border-radius:var(--r-pill);border:1px solid var(--line);background:var(--surface);color:var(--green-text);font-size:var(--fs-14);font-weight:600;text-decoration:none;}
+.food-link:hover{border-color:var(--spruce);}
+
 /* patička jako plnošířkový tmavý pruh (kolo 2) — footer nese jen barvu
    a plnou šířku, .footer-inner uvnitř drží stejný kontejner/gutter jako
    hero/nav/main, aby obsah zůstal zarovnaný na stejnou levou hranu */
@@ -858,6 +893,7 @@ footer a{color:var(--footer-link);text-decoration:underline;}
     <a href="#water" class="nav-pill" data-target="water"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3s6 7.2 6 11.5a6 6 0 0 1-12 0C6 10.2 12 3 12 3Z"/></svg><span data-i18n-en="Water">Voda</span></a>
     <a href="#obec" class="nav-pill" data-target="obec"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V10l3-2v2h2V8l3-2 3 2v2h2V8l3 2v10H4Z"/><path d="M9 20v-5h6v5"/></svg><span data-i18n-en="Town">Obec</span></a>
     <a href="#tradespeople" class="nav-pill" data-target="tradespeople"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.7 6.3 18.4 10l2.4-2.4a5 5 0 0 1-6.7 6.7L7.3 21a2 2 0 0 1-2.8-2.8l6.7-6.7a5 5 0 0 1 6.7-6.7L14.7 6.3Z"/></svg><span data-i18n-en="Services">Řemeslníci</span></a>
+    <a href="#food" class="nav-pill" data-target="food"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3v7a2 2 0 0 0 2 2 2 2 0 0 0 2-2V3M8 12v9M17 21V3c-2 1.5-3 4-3 7v3h3"/></svg><span data-i18n-en="Food">Jídlo</span></a>
   </div>
 </nav>
 
@@ -1088,6 +1124,41 @@ footer a{color:var(--footer-link);text-decoration:underline;}
       <details class="how-details">
         <summary data-i18n-en="How it works">Jak to funguje</summary>
         <p data-i18n-en="Who to call for a bricklayer, electrician or seamstress? A list from the trade licence register (ARES) — who in Zlonice is actively trading in a specific craft or regulated trade. The page only shows a phone/website where it managed to find one on OpenStreetMap — for the rest, try the &quot;find contact&quot; link. A few names look slightly faded and sort lower in the list — that just means no independent trace of them (website, reviews, social media) turned up beyond the bare registry entry. It doesn't mean they're not real or not working — plenty of small local trades run entirely by word of mouth — it's shown lower only because the page couldn't double-check it another way.">Koho zavolat, když je potřeba zedník, elektrikář nebo švadlena? Seznam z živnostenského rejstříku (ARES) — kdo v Zlonicích aktivně podniká v konkrétním řemeslném nebo vázaném oboru. Telefon/web stránka ukazuje jen tam, kde se ho podařilo dohledat na OpenStreetMap — u ostatních zkuste odkaz "najít kontakt". Pár jmen je lehce vybledlých a appka je řadí níž — znamená to jen, že se u nich nepodařilo najít žádnou nezávislou stopu (web, recenze, sociální síť) mimo samotný rejstřík. Neznamená to, že nepodnikají nebo neexistují — spousta malých místních řemeslníků funguje čistě od úst k ústům — jen appka takový záznam nemohla jinak ověřit.</p>
+      </details>
+    </div>
+  </section>
+
+  <section class="section" id="food">
+    <div class="section-head">
+      <div class="section-title">
+        <span class="section-icon-box"><svg class="section-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3v7a2 2 0 0 0 2 2 2 2 0 0 0 2-2V3M8 12v9M17 21V3c-2 1.5-3 4-3 7v3h3"/></svg></span>
+        <h2 data-i18n-en="Restaurants nearby">Restaurace v okolí</h2>
+      </div>
+      <span class="tag soon" id="foodTag"><span class="dot"></span><span data-i18n-en="loading…">načítám…</span></span>
+    </div>
+    <div id="foodCard">
+      <div class="food-tabs" role="tablist">
+        <button type="button" class="food-tab active" data-mode="daily" role="tab" data-i18n-en="Lunch menu">Polední menu</button>
+        <button type="button" class="food-tab" data-mode="permanent" role="tab" data-i18n-en="Regular menus">Stálé lístky</button>
+      </div>
+      <div class="trade-filters food-filters" id="foodDays"></div>
+      <div class="food-controls">
+        <input type="search" id="foodSearch" class="trade-search" placeholder="Hledat jídlo, např. svíčková" data-i18n-en-placeholder="Search a dish (names are in Czech)">
+        <select id="foodSort" class="food-sort" aria-label="Řazení">
+          <option value="price-asc">Cena ↑</option>
+          <option value="price-desc">Cena ↓</option>
+          <option value="name">Jídlo A–Z</option>
+          <option value="restaurant">Restaurace</option>
+        </select>
+      </div>
+      <div class="trade-filters food-filters" id="foodPlaces"></div>
+      <div class="food-list" id="foodList"></div>
+      <div class="food-subhead" data-i18n-en="Restaurants">Restaurace</div>
+      <div class="food-cards" id="foodCards"></div>
+      <p class="section-foot"><span data-i18n-en="Source:">Zdroj:</span> <span data-i18n-en="restaurants' own websites">weby restaurací</span> · <span data-i18n-en="checked on weekdays">kontrola ve všední dny</span></p>
+      <details class="how-details">
+        <summary data-i18n-en="How it works">Jak to funguje</summary>
+        <p data-i18n-en="Lunch menus are read automatically from the restaurants' own websites wherever the site allows it (Kralovický dvůr, Hugo, Továrna) — checked on weekday mornings and on Sunday evening, when the new week's menus come out. Prices and dishes are exactly as the restaurant publishes them (dish names stay in Czech). The page only shows days of the current or next week: if a restaurant hasn't published a new menu yet, it shows nothing rather than last week's menu. Restaurants that only post their menu on Facebook, as a picture or in Google Maps photos have a link and contact instead. Always check with the restaurant — they may change the menu during the day.">Polední menu se čtou automaticky přímo z webů restaurací tam, kde to web umožňuje (Kralovický dvůr, Hugo, Továrna) — kontrola ve všední dny ráno a v neděli večer, kdy vychází menu na nový týden. Ceny a jídla jsou přesně tak, jak je restaurace zveřejnila. Stránka ukazuje jen dny aktuálního či příštího týdne: když restaurace nové menu ještě nevydala, neukáže nic, ne staré menu z minulého týdne. U podniků, které menu dávají jen na Facebook, jako obrázek nebo do fotek v Google Maps, je místo menu odkaz a kontakt. Vždy si to raději ověřte u restaurace — během dne se menu může změnit nebo dojít.</p>
       </details>
     </div>
   </section>
@@ -3094,6 +3165,205 @@ async function loadTradespeople(){
   }
 }
 
+// Restaurace v okolí — stránka čte jen předzpracovaný přehled, viz
+// scripts/update-restaurants.mjs a data/README.md. Menu čteme automaticky
+// jen tam, kde to web restaurace umožňuje; u ostatních je odkaz a kontakt.
+// Názvy jídel jsou text přímo od restaurací — nepřekládáme je (nehádáme,
+// stejná zásada jako u GLOSSARY).
+const FOOD_STALE_MS = 4 * 24 * 60 * 60 * 1000; // běží denně ve všední dny + neděle, rezerva na prodloužený víkend
+let foodData = null;
+const foodState = { mode:'daily', day:null, sort:'price-asc', query:'', soups:true, place:'all' };
+
+function pragueToday(){ return new Intl.DateTimeFormat('sv-SE', {timeZone:'Europe/Prague'}).format(new Date()); }
+const foodNorm = (x) => (x || '').toLocaleLowerCase('cs').normalize('NFD').replace(/[̀-ͯ]/g, '');
+const foodKc = (n) => lang === 'en' ? `CZK ${n}` : `${n} Kč`;
+
+function foodDayLabel(iso){
+  const d = new Date(iso + 'T12:00:00');
+  const dm = d.toLocaleDateString(LOCALE(), {day:'numeric', month:'numeric'});
+  if (iso === pragueToday()) return `${t('Dnes','Today')} ${dm}`;
+  return `${d.toLocaleDateString(LOCALE(), {weekday:'short'})} ${dm}`;
+}
+
+function foodAvailableDays(){
+  const today = pragueToday();
+  const set = new Set();
+  foodData.restaurants.forEach(r => (r.daily?.days || []).forEach(d => { if (d.date >= today) set.add(d.date); }));
+  return [...set].sort();
+}
+
+function foodCollect(){
+  const out = [];
+  for (const r of foodData.restaurants){
+    if (foodState.place !== 'all' && r.id !== foodState.place) continue;
+    const items = foodState.mode === 'daily'
+      ? (r.daily?.days?.find(d => d.date === foodState.day)?.items || [])
+      : (r.permanent?.items || []);
+    items.forEach(it => out.push({...it, r}));
+  }
+  const q = foodNorm(foodState.query);
+  const filtered = out.filter(it => (foodState.soups || it.kind !== 'soup')
+    && (!q || foodNorm(`${it.name} ${it.desc || ''} ${it.section || ''} ${it.r.name}`).includes(q)));
+  const byName = (a, b) => a.name.localeCompare(b.name, 'cs');
+  const sorters = {
+    'price-asc': (a, b) => a.price - b.price || byName(a, b),
+    'price-desc': (a, b) => b.price - a.price || byName(a, b),
+    'name': byName,
+    'restaurant': (a, b) => a.r.name.localeCompare(b.r.name, 'cs') || (a.kind === 'soup' ? -1 : 0) - (b.kind === 'soup' ? -1 : 0) || a.price - b.price,
+  };
+  return filtered.sort(sorters[foodState.sort] || sorters['price-asc']);
+}
+
+function renderFoodFilters(){
+  document.querySelectorAll('.food-tab').forEach(b => b.classList.toggle('active', b.dataset.mode === foodState.mode));
+  const daysEl = document.getElementById('foodDays');
+  if (foodState.mode === 'daily'){
+    const days = foodAvailableDays();
+    if (!days.includes(foodState.day)) foodState.day = days[0] || null;
+    daysEl.innerHTML = days.map(d =>
+      `<button type="button" class="trade-chip${d === foodState.day ? ' active' : ''}" data-day="${d}">${escapeHtml(foodDayLabel(d))}</button>`).join('');
+    daysEl.style.display = days.length ? '' : 'none';
+  } else {
+    daysEl.innerHTML = '';
+    daysEl.style.display = 'none';
+  }
+  const withItems = foodData.restaurants.filter(r => foodState.mode === 'daily'
+    ? r.daily?.days?.some(d => d.date === foodState.day)
+    : r.permanent?.items?.length);
+  if (foodState.place !== 'all' && !withItems.some(r => r.id === foodState.place)) foodState.place = 'all';
+  const chip = (id, label) => `<button type="button" class="trade-chip${foodState.place === id ? ' active' : ''}" data-place="${id}">${escapeHtml(label)}</button>`;
+  document.getElementById('foodPlaces').innerHTML = withItems.length > 1
+    ? chip('all', t('Všechny','All')) + withItems.map(r => chip(r.id, r.name)).join('')
+      + `<button type="button" class="trade-chip${foodState.soups ? ' active' : ''}" data-soups="1">🍲 ${t('Polévky','Soups')}</button>`
+    : '';
+  const sortSel = document.getElementById('foodSort');
+  const labels = {'price-asc':t('Cena ↑','Price ↑'), 'price-desc':t('Cena ↓','Price ↓'), 'name':t('Jídlo A–Z','Dish A–Z'), 'restaurant':t('Restaurace','Restaurant')};
+  [...sortSel.options].forEach(o => { o.textContent = labels[o.value]; });
+  sortSel.value = foodState.sort;
+}
+
+function renderFoodList(){
+  const list = document.getElementById('foodList');
+  const items = foodCollect();
+  if (!items.length){
+    let msg;
+    if (foodState.mode === 'daily' && !foodState.day){
+      msg = t('Polední menu na tento týden zatím žádná z restaurací na webu nezveřejnila (o víkendu se obvykle nevaří, nové menu vychází v neděli večer nebo v pondělí ráno). Kontakty a odkazy jsou níž.',
+              'None of the restaurants has published a lunch menu for this week yet (usually none at weekends; new menus come out on Sunday evening or Monday morning). Contacts and links are below.');
+    } else {
+      msg = t('Nic neodpovídá — zkuste jiné hledání nebo filtr.','Nothing matches — try a different search or filter.');
+    }
+    list.innerHTML = `<div class="soon-card trade-empty">${msg}</div>`;
+    return;
+  }
+  list.innerHTML = items.map(it => {
+    const meta = [it.r.name, it.r.place, it.portion, it.section].filter(Boolean).map(escapeHtml).join(' · ');
+    return `<div class="food-row">
+        <div class="food-row-body">
+          <div class="food-dish">${escapeHtml(it.name)}${it.kind === 'soup' ? `<span class="food-soup">${t('polévka','soup')}</span>` : ''}</div>
+          <div class="food-meta">${meta}</div>
+          ${it.desc ? `<div class="food-desc">${escapeHtml(it.desc)}</div>` : ''}
+        </div>
+        <div class="food-price">${escapeHtml(foodKc(it.price))}</div>
+      </div>`;
+  }).join('');
+}
+
+function renderFoodCards(){
+  const today = pragueToday();
+  const LINK_LABELS = {
+    web: () => t('Web','Website'),
+    menu: () => t('Jídelní lístek','Menu'),
+    facebook: () => t('Facebook (denní menu)','Facebook (daily menu)'),
+    maps: () => t('Mapa a fotky menu','Map & menu photos'),
+    'daily-image': () => t('Polední menu (obrázek)','Lunch menu (image)'),
+    'menu-image': () => t('Stálý lístek (obrázek)','Regular menu (image)'),
+  };
+  document.getElementById('foodCards').innerHTML = foodData.restaurants.map(r => {
+    let status, cls;
+    const d = r.daily;
+    const hasCurrent = d?.days?.some(x => x.date >= today);
+    if (!d){ status = t('Menu jen u restaurace — viz odkaz.','Menu only at the restaurant — see link.'); cls = 'muted'; }
+    else if (d.status === 'ok' && hasCurrent){ status = '✅ ' + t('Polední menu načtené z webu restaurace.','Lunch menu loaded from the restaurant\'s website.'); cls = 'ok'; }
+    else if (d.status === 'error' && hasCurrent){ status = '⚠️ ' + t('Poslední kontrola selhala, ukazujeme dříve načtené menu.','The last check failed, showing the menu loaded earlier.'); cls = 'warn'; }
+    else if (d.status === 'error'){ status = '⚠️ ' + t('Menu se nepodařilo načíst — viz web restaurace.','Couldn\'t load the menu — see the restaurant\'s website.'); cls = 'warn'; }
+    else { status = t('Polední menu na tento týden zatím na webu není.','No lunch menu for this week on the website yet.'); cls = 'muted'; }
+    const links = [...(r.links || [])];
+    if (d?.url && /\.pdf($|\?)/i.test(d.url)) links.push({kind:'pdf', url:d.url});
+    const linkHtml = links.map(l => {
+      const label = l.kind === 'pdf' ? t('Týdenní menu (PDF)','Weekly menu (PDF)') : (LINK_LABELS[l.kind] || LINK_LABELS.web)();
+      return `<a class="food-link" href="${escapeHtml(l.url)}" target="_blank" rel="noopener">${escapeHtml(label)}</a>`;
+    }).join('');
+    const phone = r.phone ? `<a class="food-link" href="tel:${escapeHtml(r.phone.replace(/\s+/g, ''))}">📞 ${escapeHtml(r.phone)}</a>` : '';
+    return `<div class="food-card">
+        <div class="food-card-head"><strong>${escapeHtml(r.name)}</strong><span class="food-card-place">${escapeHtml(r.place)}</span></div>
+        <div class="food-card-addr">${escapeHtml(r.address || '')}</div>
+        <div class="food-card-status ${cls}">${status}</div>
+        <div class="food-card-links">${phone}${linkHtml}</div>
+      </div>`;
+  }).join('');
+}
+
+function renderFood(){ renderFoodFilters(); renderFoodList(); renderFoodCards(); }
+
+async function loadRestaurants(){
+  const tag = document.getElementById('foodTag');
+  try{
+    const res = await fetch('./data/restaurants.json', {cache:'no-store'});
+    if (!res.ok) throw new Error('HTTP ' + res.status);
+    const data = await res.json();
+    const ageMs = Date.now() - new Date(data.updated).getTime();
+    if (data.status !== 'ok' || !Array.isArray(data.restaurants)){
+      throw new Error(t('poslední aktualizace se nepovedla','the last update failed'));
+    }
+    foodData = data;
+    if (ageMs > FOOD_STALE_MS){
+      tag.className = 'tag warn';
+      tag.innerHTML = `<span class="dot"></span>${t('data nemusí být aktuální','data may be outdated')}`;
+    } else {
+      tag.className = 'tag live';
+      const when = new Date(data.updated).toLocaleString(LOCALE(), {weekday:'short', hour:'2-digit', minute:'2-digit'});
+      tag.innerHTML = `<span class="dot"></span>${t('ověřeno','checked')} ${escapeHtml(when)}`;
+    }
+    renderFood();
+
+    // Posluchače jen jednou (prvky přežívají napříč voláními, stejně jako u řemeslníků).
+    const card = document.getElementById('foodCard');
+    if (!card.dataset.listenerAttached){
+      card.dataset.listenerAttached = '1';
+      card.addEventListener('click', (e) => {
+        if (!foodData) return;
+        const tab = e.target.closest('.food-tab');
+        const day = e.target.closest('[data-day]');
+        const place = e.target.closest('[data-place]');
+        const soups = e.target.closest('[data-soups]');
+        if (tab) foodState.mode = tab.dataset.mode;
+        else if (day) foodState.day = day.dataset.day;
+        else if (place) foodState.place = place.dataset.place;
+        else if (soups) foodState.soups = !foodState.soups;
+        else return;
+        renderFoodFilters(); renderFoodList();
+      });
+      document.getElementById('foodSearch').addEventListener('input', (e) => {
+        foodState.query = e.target.value.trim();
+        if (foodData) renderFoodList();
+      });
+      document.getElementById('foodSort').addEventListener('change', (e) => {
+        foodState.sort = e.target.value;
+        if (foodData) renderFoodList();
+      });
+    }
+  }catch(e){
+    tag.className = 'tag warn';
+    tag.innerHTML = `<span class="dot"></span>${t('nelze ověřit','cannot verify')}`;
+    document.getElementById('foodDays').innerHTML = '';
+    document.getElementById('foodPlaces').innerHTML = '';
+    document.getElementById('foodCards').innerHTML = '';
+    document.getElementById('foodList').innerHTML =
+      `<div class="soon-card trade-empty">${t(`Přehled restaurací se nepodařilo načíst (${escapeHtml(e.message)}). Zkuste to prosím později.`, `Failed to load the restaurants overview (${escapeHtml(e.message)}). Please try again later.`)}</div>`;
+  }
+}
+
 // Úřední deska Městyse Zlonice — stránka jen čte předzpracovaný přehled, viz
 // scripts/update-uredni-deska.mjs (RSS + OCR rozpočtových opatření, běží
 // jen na droplu). U rozpočtových opatření stránka ukazuje deterministicky
@@ -3202,6 +3472,7 @@ loadDepartures();
 loadTraffic();
 loadWinter();
 loadTradespeople();
+loadRestaurants();
 loadUredniDeska();
 
 // Přepínač tmavého režimu — data-theme na <html> už nastavil předběžný
@@ -3245,7 +3516,7 @@ loadUredniDeska();
     applyI18n();
     renderClock();
     loadAlerts(); loadWater(); loadWeather(); loadAirQuality(); loadAres();
-    loadDepartures(); loadTraffic(); loadWinter(); loadTradespeople(); loadUredniDeska();
+    loadDepartures(); loadTraffic(); loadWinter(); loadTradespeople(); loadUredniDeska(); loadRestaurants();
   });
 })();
 
