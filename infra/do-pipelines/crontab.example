@@ -53,3 +53,11 @@
 #   sudo apt-get install -y poppler-utils tesseract-ocr tesseract-ocr-ces
 # (viz komentář v scripts/update-uredni-deska.mjs)
 7 6 * * * . <CESTA_K_ENV_SOUBORU> && <CESTA_K_REPU>/infra/do-pipelines/run-and-push.sh scripts/update-uredni-deska.mjs data/uredni-deska.json "Update úřední deska" >> $HOME/zlonice-ted-cron.log 2>&1
+
+# Restaurace v okolí (polední menu z webů restaurací) — ve všední dny
+# 8:15 a 10:15 SEČ (7:15/9:15 UTC; v létě o hodinu později, nevadí) a
+# v neděli večer, kdy restaurace vydávají menu na nový týden. Nepotřebuje
+# žádné tajné hodnoty, jen pdftotext (balík poppler-utils — na droplu už
+# je kvůli úřední desce). Viz scripts/update-restaurants.mjs.
+15 7,9 * * 1-5 . <CESTA_K_ENV_SOUBORU> && <CESTA_K_REPU>/infra/do-pipelines/run-and-push.sh scripts/update-restaurants.mjs data/restaurants.json "Update restaurants" >> $HOME/zlonice-ted-cron.log 2>&1
+15 18 * * 0 . <CESTA_K_ENV_SOUBORU> && <CESTA_K_REPU>/infra/do-pipelines/run-and-push.sh scripts/update-restaurants.mjs data/restaurants.json "Update restaurants" >> $HOME/zlonice-ted-cron.log 2>&1

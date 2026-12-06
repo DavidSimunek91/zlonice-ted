@@ -1,0 +1,35 @@
+name: Update restaurants
+
+# Bez automatického časovače: skutečný zdroj pravdy je droplet cron
+# (infra/do-pipelines/crontab.example), stejně jako u ostatních pipeline.
+# Workflow zůstává pro ruční spuštění (např. při ladění čteček).
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - run: sudo apt-get install -y -q poppler-utils >/dev/null
+      - name: Fetch restaurant menus
+        run: node scripts/update-restaurants.mjs
+      - name: Commit if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add data/restaurants.json
+          if git diff --staged --quiet; then exit 0; fi
+          git commit -m "Update restaurants [skip ci]"
+          for attempt in 1 2 3 4 5; do
+            if git push; then exit 0; fi
+            git fetch origin main && git rebase origin/main || exit 1
+            sleep $((attempt * 2))
+          done
+          exit 1
