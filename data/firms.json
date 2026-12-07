@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updated": "2026-12-06T12:50:40.538Z",
+  "updated": "2026-12-07T14:36:39.871Z",
   "active": [
     {
       "czNace2008": [
@@ -148,8 +148,8 @@
     },
     {
       "czNace2008": [
-        "181",
-        "9499"
+        "9499",
+        "181"
       ],
       "datumVzniku": "2013-12-03",
       "obchodniJmeno": "Vlastivědný kroužek Zlonicka z.s."
@@ -1116,22 +1116,9 @@
     },
     {
       "czNace2008": [
-        "0149",
-        "016",
-        "021",
-        "089",
-        "23910",
-        "244",
-        "251",
-        "256",
-        "266",
-        "29200",
-        "3020",
-        "38",
-        "43120",
-        "452",
-        "4939",
-        "521"
+        "00",
+        "49410",
+        "493"
       ],
       "datumVzniku": "2020-04-22",
       "obchodniJmeno": "Peter Jašurek"
@@ -1567,18 +1554,6 @@
       ],
       "datumVzniku": "2022-07-26",
       "obchodniJmeno": "Jana Ježková"
-    },
-    {
-      "czNace2008": [
-        "43120",
-        "43210",
-        "43220",
-        "47",
-        "772",
-        "46"
-      ],
-      "datumVzniku": "2022-08-02",
-      "obchodniJmeno": "Rezek inženýrské sítě s.r.o."
     },
     {
       "czNace2008": [
@@ -2407,7 +2382,7 @@
         "46",
         "772",
         "00",
-        "2223"
+        "22230"
       ],
       "datumVzniku": "1997-03-24",
       "obchodniJmeno": "OKNA Vorlíček s.r.o."
@@ -2788,10 +2763,11 @@
       "czNace2008": [
         "256",
         "257",
-        "33200",
-        "431",
-        "461",
-        "52"
+        "52",
+        "433",
+        "2511",
+        "43120",
+        "00"
       ],
       "datumVzniku": "1992-10-29",
       "obchodniJmeno": "Karel Vaněk"
@@ -3330,16 +3306,16 @@
     },
     {
       "czNace2008": [
-        "95220",
-        "43120",
-        "6820",
         "00",
         "107",
         "11010",
         "49410",
         "56100",
         "90020",
-        "G"
+        "G",
+        "95220",
+        "43120",
+        "6820"
       ],
       "datumVzniku": "1999-01-04",
       "obchodniJmeno": "David Vávra"
@@ -3941,7 +3917,7 @@
         "471"
       ],
       "datumVzniku": "2006-10-16",
-      "obchodniJmeno": "Hung Trinh Huu"
+      "obchodniJmeno": "Huu Hung Trinh"
     },
     {
       "czNace2008": [
