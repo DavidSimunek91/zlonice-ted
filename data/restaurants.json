@@ -1,0 +1,844 @@
+{
+ "status": "ok",
+ "updated": "2026-12-06T16:47:00.046Z",
+ "today": "2026-12-06",
+ "restaurants": [
+  {
+   "id": "kralovicky-dvur",
+   "name": "Kralovický dvůr",
+   "place": "Královice (Zlonice)",
+   "address": "Královice 91, Zlonice",
+   "phone": "+420 606 716 020",
+   "links": [
+    {
+     "kind": "web",
+     "url": "https://www.kralovickydvur.cz/"
+    },
+    {
+     "kind": "menu",
+     "url": "https://kralovickydvur.cz/7-jidelni-listek"
+    }
+   ],
+   "daily": {
+    "status": "ok",
+    "checked": "2026-12-06T16:47:00.046Z",
+    "url": "https://www.kralovickydvur.cz/5-denni-menu-7-12-11-12-2026",
+    "days": [
+     {
+      "date": "2026-12-07",
+      "items": [
+       {
+        "name": "Kukuřičný krém s bylinkami a smetanou",
+        "price": 52,
+        "kind": "soup"
+       },
+       {
+        "name": "Vepřové kostky na kmíně, těstovina",
+        "price": 169,
+        "kind": "main"
+       },
+       {
+        "name": "Kapustový karbanátek, bramborová kaše, rajčatový salát",
+        "price": 179,
+        "kind": "main"
+       }
+      ]
+     },
+     {
+      "date": "2026-12-08",
+      "items": [
+       {
+        "name": "Kuřecí vývar se zeleninou a nudlemi",
+        "price": 52,
+        "kind": "soup"
+       },
+       {
+        "name": "Záhorácky závitek se šťouchaným bramborem",
+        "price": 169,
+        "kind": "main"
+       },
+       {
+        "name": "Penne s pikantním salámem, rajčaty, smetanou a kozím sýrem",
+        "price": 169,
+        "kind": "main"
+       }
+      ]
+     },
+     {
+      "date": "2026-12-09",
+      "items": [
+       {
+        "name": "Prdelačka",
+        "price": 52,
+        "kind": "main"
+       },
+       {
+        "name": "Hovězí stroganov, dušená rýže",
+        "price": 179,
+        "kind": "main"
+       },
+       {
+        "name": "Mexická pánev s fazolemi, zeleninou, čerstvý chléb",
+        "price": 169,
+        "kind": "main"
+       }
+      ]
+     },
+     {
+      "date": "2026-12-10",
+      "items": [
+       {
+        "name": "Zelňačka",
+        "price": 52,
+        "kind": "main"
+       },
+       {
+        "name": "Pečené králičí stehno, špenát, bramborový knedlík",
+        "price": 169,
+        "kind": "main"
+       },
+       {
+        "name": "Vepřový steak se sázeným vejcem, slaninou, hranolky",
+        "price": 179,
+        "kind": "main"
+       }
+      ]
+     },
+     {
+      "date": "2026-12-11",
+      "items": [
+       {
+        "name": "Bramboračka",
+        "price": 52,
+        "kind": "soup"
+       },
+       {
+        "name": "Vylítaný španělský ptáček, houskový knedlík",
+        "price": 179,
+        "kind": "main"
+       },
+       {
+        "name": "Špagety aglio olio, e peperoncino, parmezán",
+        "price": 159,
+        "kind": "main"
+       }
+      ]
+     }
+    ]
+   },
+   "permanent": {
+    "status": "ok",
+    "checked": "2026-12-06T16:47:00.046Z",
+    "url": "https://kralovickydvur.cz/7-jidelni-listek",
+    "items": [
+     {
+      "section": "Předkrmy",
+      "name": "Královický talíř",
+      "desc": "Výběr domácích uzenin – uzená krkovice, uzený bůček, dančí salám a klobása, křenová pěna, nakládaná zelenina a kváskový chléb",
+      "price": 149,
+      "kind": "main"
+     },
+     {
+      "section": "Předkrmy",
+      "name": "Dančí maso z Královické farmy",
+      "desc": "Dančí maso připravené ve vlastní šťávě, kváskový chléb, nakládaná cibule a nakládaná hořčice z petrváče",
+      "price": 129,
+      "kind": "main"
+     },
+     {
+      "section": "Předkrmy",
+      "name": "Tatarák z hovězího zadního",
+      "desc": "Čerstvě mleté hovězí zadní s pečenou morkovou kostí, okurkovou majonézou, strouhaným žloutkem, cibulovou marmeládou a česnekem, křupavé pečené topinky",
+      "price": 259,
+      "kind": "main"
+     },
+     {
+      "section": "Polévka",
+      "name": "Dančí vývar",
+      "desc": "Silný dančí vývar s kořenovou zeleninou, domácími játrovými knedlíčky a domácí těstovinou",
+      "price": 86,
+      "kind": "soup"
+     },
+     {
+      "section": "Polévka",
+      "name": "Kulajda",
+      "desc": "Kulajda s vejcem připraveným na 63 °C, lesními houbami, bramborami a nakládanými liškami, koprový olej a čerstvý kopr",
+      "price": 95,
+      "kind": "soup"
+     },
+     {
+      "section": "Hlavní jídla",
+      "name": "Dančí hřbet",
+      "desc": "Šťavnatý dančí hřbet, švestkový demi-glace a křupavé parmazánové krokety",
+      "price": 589,
+      "kind": "main"
+     },
+     {
+      "section": "Hlavní jídla",
+      "name": "Dančí řízky",
+      "desc": "Křehké dančí řízky v křupavém trojobalu, vídeňský bramborový salát a nakládaná červená cibule",
+      "price": 279,
+      "kind": "main"
+     },
+     {
+      "section": "Hlavní jídla",
+      "name": "Dančí burger",
+      "desc": "Šťavnaté dančí maso v housce, šípková majonéza, karamelizovaná cibule, naše nakládaná okurka, čerstvý salát, ementál, hranolky",
+      "price": 295,
+      "kind": "main"
+     },
+     {
+      "section": "Hlavní jídla",
+      "name": "Španělský ptáček",
+      "desc": "Tradiční španělský ptáček, jemná bramborová kaše a silná masová omáčka",
+      "price": 269,
+      "kind": "main"
+     },
+     {
+      "section": "Hlavní jídla",
+      "name": "Královický burger",
+      "desc": "Šťavnaté hovězí maso v housce, pikantní majonéza, cheddar, slanina, čerstvý salát a rajče, hranolky",
+      "price": 319,
+      "kind": "main"
+     },
+     {
+      "section": "Hlavní jídla",
+      "name": "Segedínský guláš",
+      "desc": "Segedínský guláš s pečeným vepřovým bůčkem, omáčkou z pečených paprik, houskovým knedlíkem a smaženým kysaným zelím, zakysaná smetana",
+      "price": 239,
+      "kind": "main"
+     },
+     {
+      "section": "Hlavní jídla",
+      "name": "Vepřová žebra v pivní marinádě",
+      "desc": "Pomalu pečená vepřová žebra v pivní marinádě, rozpečený kváskový chléb, hořčice, vejmrda a nakládaná zelenina",
+      "price": 315,
+      "kind": "main"
+     },
+     {
+      "section": "Hlavní jídla",
+      "name": "Konfitované kachní stehno",
+      "desc": "Pomalu konfitované kachní stehno, červené zelí, bramborové knedlíky, smažená cibulka a silná kachní omáčka",
+      "price": 289,
+      "kind": "main"
+     },
+     {
+      "section": "Hlavní jídla",
+      "name": "Svíčková na smetaně",
+      "desc": "Svíčková na smetaně, karlovarský knedlík, brusinky a uzená slanina",
+      "price": 289,
+      "kind": "main"
+     },
+     {
+      "section": "Hlavní jídla",
+      "name": "Kuřecí prso sous-vide",
+      "desc": "Kuřecí supreme s kůží připravené metodou sous-vide, dýňové pyré, restovaná cuketa, cherry rajčata a naše nakládaná dýně, máslovo-pomerančová omáčka",
+      "price": 289,
+      "kind": "main"
+     },
+     {
+      "section": "Hlavní jídla",
+      "name": "Pečený pstruh na másle",
+      "desc": "Pečený pstruh na másle, pečené brambory, česnekové máslo, koprový dip a naše nakládané okurky",
+      "price": 299,
+      "kind": "main"
+     },
+     {
+      "section": "Hlavní jídla",
+      "name": "Špecle s lesními houbami",
+      "desc": "Špecle s lesními houbami, smetanou a uzeným sýrem, smažená cibulka",
+      "price": 239,
+      "kind": "main"
+     },
+     {
+      "section": "Hlavní jídla",
+      "name": "Smažená gouda",
+      "desc": "Gouda v křupavém trojobalu, opečené brambory a naše domácí tatarka",
+      "price": 239,
+      "kind": "main"
+     },
+     {
+      "section": "Hlavní jídla",
+      "name": "Caesar salát",
+      "desc": "Římský salát s kuřecím masem, slaninou, křupavými krutony a parmazánem, caesar dresink",
+      "price": 289,
+      "kind": "main"
+     },
+     {
+      "section": "Děti",
+      "name": "Kuřecí řízky, bramborová kaše",
+      "desc": null,
+      "price": 159,
+      "kind": "main"
+     },
+     {
+      "section": "Děti",
+      "name": "Hovězí svíčková na smetaně s žemlovým knedlíkem, uzenou slaninou, brusinky",
+      "desc": null,
+      "price": 169,
+      "kind": "main"
+     },
+     {
+      "section": "Děti",
+      "name": "Sýr gouda obalovaný v křupavé strouhance s opečenými brambory a naší tatarskou omáčkou",
+      "desc": null,
+      "price": 149,
+      "kind": "main"
+     },
+     {
+      "section": "Dezerty",
+      "name": "Buchty",
+      "desc": "Tradiční domácí buchty plněné tvarohem, mákem a povidly, podávané s vanilkovou omáčkou, rozinkami a rumovým máslem",
+      "price": 139,
+      "kind": "main"
+     }
+    ]
+   }
+  },
+  {
+   "id": "hugo",
+   "name": "Hugo Restaurant",
+   "place": "Slaný",
+   "address": "Wilsonova 585, Slaný",
+   "phone": "+420 734 154 250",
+   "links": [
+    {
+     "kind": "web",
+     "url": "https://www.bagelcafe.cz/"
+    },
+    {
+     "kind": "menu",
+     "url": "https://www.bagelcafe.cz/stale-menu/"
+    }
+   ],
+   "daily": {
+    "status": "none",
+    "checked": "2026-12-06T16:47:00.046Z",
+    "url": "https://www.bagelcafe.cz/",
+    "days": [],
+    "note": "Menu na webu nenalezeno."
+   },
+   "permanent": {
+    "status": "ok",
+    "checked": "2026-12-06T16:47:00.046Z",
+    "url": "https://www.bagelcafe.cz/stale-menu/",
+    "items": [
+     {
+      "section": "Malá jídla",
+      "name": "Polévka",
+      "desc": "dle aktuální nabídky z čerstvých sezónních surovin",
+      "price": 79,
+      "kind": "soup"
+     },
+     {
+      "section": "Malá jídla",
+      "name": "Roastbeef",
+      "desc": "plátky anglického roastbeefu, redukce z červené cibule, křenový dresing, parmezán, rukola, rozpečená bagetka",
+      "price": 219,
+      "kind": "main"
+     },
+     {
+      "section": "Malá jídla",
+      "name": "Tatarák z pravé svíčkové",
+      "desc": "tradiční tatarák dle receptury našich kuchařů, topinky, česnek",
+      "price": 259,
+      "kind": "main"
+     },
+     {
+      "section": "Malá jídla",
+      "name": "Tataráček z lososa",
+      "desc": "crème fraîche, kapary, červená cibulka, olivový olej, salátek z rukoly, rozpečený toast",
+      "price": 199,
+      "kind": "main"
+     },
+     {
+      "section": "Malá jídla",
+      "name": "Jalapeño cheese fries",
+      "desc": "hranolky zapečené s jalapeño papričkami a čedarovou omáčkou, na přání se slaninou (139,-)",
+      "price": 129,
+      "kind": "main"
+     },
+     {
+      "section": "Saláty",
+      "name": "Caesar",
+      "desc": "grilovaná kuřecí prsa, římský salát, parmezán, tradiční Caesar dresing, krutony",
+      "price": 259,
+      "kind": "main"
+     },
+     {
+      "section": "Saláty",
+      "name": "Flank steak",
+      "desc": "filírovaný hovězí flank, římský salát, rukola, cherry rajčátka, pečená cuketa, karamelizované ořechy, balsamico dresing",
+      "price": 259,
+      "kind": "main"
+     },
+     {
+      "section": "Saláty",
+      "name": "Grilovaný kozí sýr",
+      "desc": "římský salát, rukola, cherry rajčátka, pečená cuketa, karamelizované ořechy, balsamico dresing",
+      "price": 259,
+      "kind": "main"
+     },
+     {
+      "section": "Burgery & sandwiche",
+      "name": "Pastrami sendvič",
+      "desc": "tenké plátky PASTRAMI, grilované kysané zelí, ementál, Reuben dressing, kváskový chléb Old Charles, hranolky",
+      "price": 299,
+      "kind": "main"
+     },
+     {
+      "section": "Burgery & sandwiche",
+      "name": "Club sandwich",
+      "desc": "grilované kuřecí, slanina, rajče, nakládačka, salát, čedar, majonéza, volské oko, hranolky nebo coleslaw",
+      "price": 299,
+      "kind": "main"
+     },
+     {
+      "section": "Burgery & sandwiche",
+      "name": "Double smash burger",
+      "desc": "dva plátky mletého hovězího, dvojitá dávka čedaru, nakládané okurky, bílá cibule, original SMASH omáčka",
+      "price": 299,
+      "kind": "main"
+     },
+     {
+      "section": "Burgery & sandwiche",
+      "name": "Kentucky spirit",
+      "desc": "mleté hovězí, čedarová omáčka, salát, rajče, cibulové kroužky, BBQ omáčka s višňovým bourbonem, majonéza",
+      "price": 299,
+      "kind": "main"
+     },
+     {
+      "section": "Burgery & sandwiche",
+      "name": "El patrón",
+      "desc": "mleté hovězí, porce čedaru, naložené jalapeňo papričky, chorizo, smažená cibule, chipotle majonéza",
+      "price": 299,
+      "kind": "main"
+     },
+     {
+      "section": "Burgery & sandwiche",
+      "name": "Hugo burger",
+      "desc": "trhané dlouze tažené hovězí, rajče, rukola, rozpečený čedar, domácí BBQ & guacamole omáčka",
+      "price": 299,
+      "kind": "main"
+     },
+     {
+      "section": "Burgery & sandwiche",
+      "name": "Pipi vol.2",
+      "desc": "křupavé smažené kuřecí, rozpečený čedar, římský salát, mango čatní s červenou cibulkou, limetkové aioli",
+      "price": 299,
+      "kind": "main"
+     },
+     {
+      "section": "Burgery & sandwiche",
+      "name": "The beyond vege burger",
+      "desc": "čedar, nakládaná okurka, rajče, salát, červená cibulka, Hugo majonéza",
+      "price": 299,
+      "kind": "main"
+     },
+     {
+      "section": "Hlavní chody",
+      "name": "Steak svíčková",
+      "desc": "křehký steak z pravé svíčkové, příloha & omáčka zelený pepř /parmezán / hříbky",
+      "price": 479,
+      "kind": "main"
+     },
+     {
+      "section": "Hlavní chody",
+      "name": "Steak flank",
+      "desc": "vyzrálý steak z hovězího pupku, příloha & omáčka zelený pepř / parmezán / hříbky",
+      "price": 339,
+      "kind": "main"
+     },
+     {
+      "section": "Hlavní chody",
+      "name": "Roastbeef",
+      "desc": "plátky anglického roastbeefu, steakové hranolky, domácí tatarská omáčka, křupavá cibulka",
+      "price": 329,
+      "kind": "main"
+     },
+     {
+      "section": "Hlavní chody",
+      "name": "Thajská Žebírka",
+      "desc": "grilovaná vepřová žebírka marinovaná v asijském stylu, zelný salátek s bylinkami a mungo klíčky, rozp. chléb",
+      "price": 299,
+      "kind": "main"
+     },
+     {
+      "section": "Hlavní chody",
+      "name": "Panenka",
+      "desc": "medailonky z vepřové panenky, příloha & omáčka zelený pepř / parmezán / hříbky",
+      "price": 369,
+      "kind": "main"
+     },
+     {
+      "section": "Hlavní chody",
+      "name": "Kuřecí steak",
+      "desc": "na čerstvých bylinkách, příloha & omáčka zelený pepř / parmezán / hříbky",
+      "price": 269,
+      "kind": "main"
+     },
+     {
+      "section": "Hlavní chody",
+      "name": "Losos filet",
+      "desc": "grilovaný steak z norského lososa, jemná dijonská omáčka, citron, příloha",
+      "price": 389,
+      "kind": "main"
+     },
+     {
+      "section": "Hlavní chody",
+      "name": "Cheddar quesadilla",
+      "desc": "quesadilla zapečená s čedarem, salsa mexicana & salsa verde, zakysačka, salátek, nachos",
+      "price": 229,
+      "kind": "main"
+     },
+     {
+      "section": "Hlavní chody",
+      "name": "Smažený sýr gouda",
+      "desc": "domácí tatarská omáčka, příloha",
+      "price": 219,
+      "kind": "main"
+     },
+     {
+      "section": "Čerstvá pasta",
+      "name": "Carpaccio & bazalka",
+      "desc": "hovězí svíčková, domácí bazalkové pesto, parmezán, rukola, citron",
+      "price": 279,
+      "kind": "main"
+     },
+     {
+      "section": "Čerstvá pasta",
+      "name": "Panenka & hříbky",
+      "desc": "restovaný česnek, parmezán",
+      "price": 259,
+      "kind": "main"
+     },
+     {
+      "section": "Čerstvá pasta",
+      "name": "Kuřecí & špenát",
+      "desc": "česnek, kapka smetany, parmezán",
+      "price": 259,
+      "kind": "main"
+     },
+     {
+      "section": "Čerstvá pasta",
+      "name": "Krevety",
+      "desc": "cherry rajčátka, česnek, šalotka, bílé víno, bazalkové pesto, petrželka, parmezán",
+      "price": 259,
+      "kind": "main"
+     },
+     {
+      "section": "Pro děti",
+      "name": "Kuřecí řízečky",
+      "desc": "& příloha dle výběru, možnost přírodní úpravy",
+      "price": 169,
+      "kind": "main"
+     },
+     {
+      "section": "Pro děti",
+      "name": "Burgřík",
+      "desc": "domácí bulka, kuřecí prsa na přírodno, slanina, cheddar, salát, rajče, majonéza, malé hranolky, kečup",
+      "price": 169,
+      "kind": "main"
+     },
+     {
+      "section": "Pro děti",
+      "name": "Špagety",
+      "desc": "čerstvé těstoviny, máslo, parmezán",
+      "price": 119,
+      "kind": "main"
+     },
+     {
+      "section": "Pro děti",
+      "name": "Hranolky",
+      "desc": null,
+      "price": 60,
+      "kind": "main"
+     },
+     {
+      "section": "Pro děti",
+      "name": "Hranolky",
+      "desc": "kečup nebo tatarská omáčka",
+      "price": 80,
+      "kind": "main"
+     },
+     {
+      "section": "Pro děti",
+      "name": "Tortilla chips – k pivu, vínu nebo jen tak 🙂",
+      "desc": "Natural Křupavé, jemně solené, kukuřičné bezlepkové chipsy s autentickou chutí mexické kuchyně.",
+      "price": 129,
+      "kind": "main"
+     },
+     {
+      "section": "Pro děti",
+      "name": "Jalapeño lime",
+      "desc": "Pikantní chipsy s příchutí jalapeño papriček, limetky, koriandru a zázvoru.",
+      "price": 129,
+      "kind": "main"
+     },
+     {
+      "section": "Pro děti",
+      "name": "Chipotle adobo",
+      "desc": "Pikantní chipsy s příchutí uzených jalapeño papriček.",
+      "price": 129,
+      "kind": "main"
+     },
+     {
+      "section": "Dezerty",
+      "name": "Crème brûlée",
+      "desc": "vanilkový krém se zkaramelizovanou krustičkou",
+      "price": 129,
+      "kind": "main"
+     },
+     {
+      "section": "Dezerty",
+      "name": "Čokoládové souffle",
+      "desc": "horký čokoládový dortík s vanilkovou omáčkou, malinami a zakysanou smetanou",
+      "price": 129,
+      "kind": "main"
+     },
+     {
+      "section": "Dezerty",
+      "name": "Zmrzlina pana hrivňáka z kačice",
+      "desc": "opravdová zmrzlina vyráběná z čerstvého ovoce (cena za kopeček)",
+      "price": 39,
+      "kind": "main"
+     }
+    ]
+   }
+  },
+  {
+   "id": "tovarna",
+   "name": "Továrna Pivovar",
+   "place": "Slaný",
+   "address": "Wilsonova 689, Slaný",
+   "phone": "+420 312 522 822",
+   "links": [
+    {
+     "kind": "web",
+     "url": "https://www.tovarnapivovar.cz/restaurace/"
+    }
+   ],
+   "daily": {
+    "status": "ok",
+    "checked": "2026-12-06T16:47:00.046Z",
+    "url": "https://www.tovarnapivovar.cz/wp-content/uploads/2026/12/MENU_PROSINEC_2.pdf",
+    "days": [
+     {
+      "date": "2026-12-07",
+      "items": [
+       {
+        "name": "Bramboračka s hříbky",
+        "portion": "0,25l",
+        "price": 59,
+        "kind": "soup"
+       },
+       {
+        "name": "Míchaný salát s tuňákem, vejcem, olivami a hořčičným dresingem",
+        "portion": "350g",
+        "price": 169,
+        "kind": "main"
+       },
+       {
+        "name": "Vepřové výpečky po pivovarsku, zadělávané bílé zelí, bramborové knedlíky",
+        "portion": "150g",
+        "price": 179,
+        "kind": "main"
+       },
+       {
+        "name": "Kuřecí steak v bylinkách, pepřová omáčka, pečené zámecké brambory",
+        "portion": "150g",
+        "price": 189,
+        "kind": "main"
+       }
+      ]
+     },
+     {
+      "date": "2026-12-08",
+      "items": [
+       {
+        "name": "Drůbeží vývar, trhané maso, zelenina, celestýnské nudle",
+        "portion": "0,25l",
+        "price": 59,
+        "kind": "soup"
+       },
+       {
+        "name": "Halušky s uzeným masem, bílým zelím a smaženou cibulkou",
+        "portion": "350g",
+        "price": 159,
+        "kind": "main"
+       },
+       {
+        "name": "Čevabčiči, vařené brambory, cibulka, hořčice, kyselá okurka",
+        "portion": "150g",
+        "price": 169,
+        "kind": "main"
+       },
+       {
+        "name": "Kuřecí kung-pao, smažené hranolky",
+        "portion": "150g",
+        "price": 179,
+        "kind": "main"
+       }
+      ]
+     },
+     {
+      "date": "2026-12-09",
+      "items": [
+       {
+        "name": "Česnekový krém, krutony s parmezánem",
+        "portion": "0,25l",
+        "price": 59,
+        "kind": "soup"
+       },
+       {
+        "name": "Grilovaná papriková klobása, čočka na kyselo, sázené vejce, kyselá okurka",
+        "portion": "170g",
+        "price": 159,
+        "kind": "main"
+       },
+       {
+        "name": "Strozapretti s chorizem, pečenou zeleninou a hoblinami Gran Moravia",
+        "portion": "300g",
+        "price": 169,
+        "kind": "main"
+       },
+       {
+        "name": "Kuřecí stehno á la kachna, červené zelí, bramborové knedlíky",
+        "portion": "220g",
+        "price": 179,
+        "kind": "main"
+       }
+      ]
+     },
+     {
+      "date": "2026-12-10",
+      "items": [
+       {
+        "name": "Jihočeská kulajda",
+        "portion": "0,25l",
+        "price": 59,
+        "kind": "soup"
+       },
+       {
+        "name": "Domácí bramborové noky s vepřovou panenkou, hobliny gran moravia",
+        "portion": "250g",
+        "price": 169,
+        "kind": "main"
+       },
+       {
+        "name": "Znojemská hovězí pečeně, dušená jasmínová rýže",
+        "portion": "150g",
+        "price": 179,
+        "kind": "main"
+       },
+       {
+        "name": "Mac and Cheese se smaženým marinovaným kuřetem",
+        "portion": "350g",
+        "price": 179,
+        "kind": "main"
+       }
+      ]
+     },
+     {
+      "date": "2026-12-11",
+      "items": [
+       {
+        "name": "Hovězí vývar, maso, zelenina, nudličky",
+        "portion": "0,25l",
+        "price": 59,
+        "kind": "soup"
+       },
+       {
+        "name": "Lasagne s boloňským ragú, gratinované mozzarellou",
+        "portion": "300g",
+        "price": 169,
+        "kind": "main"
+       },
+       {
+        "name": "Pikantní směs z vepřové panenky, naše bramboráčky",
+        "portion": "150g",
+        "price": 179,
+        "kind": "main"
+       },
+       {
+        "name": "Caesar wrap s kuřecím masem, slaninou a parmezánem, hranolky",
+        "portion": "150g",
+        "price": 189,
+        "kind": "main"
+       }
+      ]
+     }
+    ]
+   },
+   "permanent": null
+  },
+  {
+   "id": "stare-slany",
+   "name": "Staré Slaný (Golf Beřovice)",
+   "place": "Beřovice",
+   "address": "Beřovice 15",
+   "phone": "+420 734 134 935",
+   "links": [
+    {
+     "kind": "web",
+     "url": "https://www.gcbr.cz/restaurace/"
+    },
+    {
+     "kind": "daily-image",
+     "url": "https://www.gcbr.cz/restaurace/poledni-menu/"
+    },
+    {
+     "kind": "menu-image",
+     "url": "https://www.gcbr.cz/restaurace/stale-menu/"
+    }
+   ],
+   "daily": null,
+   "permanent": null
+  },
+  {
+   "id": "zlonicka-jidelna",
+   "name": "Zlonická jídelna",
+   "place": "Zlonice",
+   "address": "nám. Pod Lipami 5, Zlonice",
+   "phone": null,
+   "links": [
+    {
+     "kind": "facebook",
+     "url": "https://www.facebook.com/Zlonickajidelna/"
+    }
+   ],
+   "daily": null,
+   "permanent": null
+  },
+  {
+   "id": "delnicky-dum",
+   "name": "Dělnický dům",
+   "place": "Zlonice",
+   "address": "Revoluční 237, Zlonice",
+   "phone": null,
+   "links": [
+    {
+     "kind": "facebook",
+     "url": "https://www.facebook.com/p/D%C4%9Bl%C5%88%C3%A1k-Zlonice-100054344449471/"
+    }
+   ],
+   "daily": null,
+   "permanent": null
+  },
+  {
+   "id": "kitakata",
+   "name": "Kitakata",
+   "place": "Slaný",
+   "address": "Ouvalova 390, Slaný",
+   "phone": null,
+   "links": [
+    {
+     "kind": "maps",
+     "url": "https://maps.app.goo.gl/gyu6eALUtjzGRDKQ6"
+    }
+   ],
+   "daily": null,
+   "permanent": null
+  }
+ ]
+}

@@ -386,3 +386,38 @@ stejně snadno jako Open-Meteo.
 - **Zpracovává se jen jednou:** jakmile je položka (`id`) jednou úspěšně
   v `uredni-deska.json`, příští běhy ji jen převezmou beze změny — ať se
   pořád dokola nestahuje a neOCRuje totéž.
+
+## Restaurace v okolí (`restaurants.json`)
+
+- **Aktualizace:** droplet cron (`infra/do-pipelines/crontab.example`), ve
+  všední dny dvakrát dopoledne a v neděli večer. Ruční spuštění:
+  `.github/workflows/update-restaurants.yml` (workflow_dispatch).
+- **Skript:** `scripts/update-restaurants.mjs`. Pevný seznam 7 podniků
+  (vybraný s provozovatelem webu) je přímo v něm (`RESTAURANTS`).
+- **Odkud se co čte (ověřeno sondou na živých webech, listopad/prosinec 2026):**
+
+  | Podnik | Polední menu | Stálý lístek |
+  |---|---|---|
+  | Kralovický dvůr | HTML tabulky po dnech s datem; odkaz na týden se mění, hledá se na hlavní stránce | HTML (`/7-jidelni-listek`) |
+  | Hugo (Slaný) | hlavní stránka, blok `.hugo--daily-menu` (den + číslo dne bez měsíce → dopočítá se); o víkendu blok chybí | HTML (`/stale-menu/`) |
+  | Továrna (Slaný) | týdenní PDF s textem (`pdftotext`), odkaz "Týdenní menu" na `/restaurace/`; šablonu mění — čtečka zná dva tvary | PDF bez textu (křivky) → jen odkaz |
+  | Staré Slaný (Golf Beřovice) | obrázek → jen odkaz | obrázek → jen odkaz |
+  | Zlonická jídelna, Dělnický dům | jen Facebook → odkaz | – |
+  | Kitakata | jen fotky v Google Maps → odkaz | – |
+
+- **Tvar:** `{status, updated, today, restaurants:[{id, name, place,
+  address, phone, links[], daily, permanent}]}`.
+  `daily = {status: ok|none|error, checked, url, days:[{date, items:[{name,
+  price, kind: soup|main, portion?}]}], note?, error?}`,
+  `permanent = {status: ok|stale|error, checked, url, items:[{section, name,
+  desc, price, kind}]}`. `daily`/`permanent` je `null`, když se u podniku
+  nečte vůbec (jen odkaz).
+- **Pojistky:** dny mimo okno [dnes − 6, dnes + 13] se zahazují (web, který
+  pořád ukazuje minulý týden, se neukáže jako aktuální). Selže-li čtení
+  jedné restaurace, ostatní běží dál a u ní zůstane dříve načtené menu,
+  jen pokud ještě spadá do okna. Stálý lístek se při chybě nechá poslední
+  načtený (`status: "stale"`). Nic se nedomýšlí — co se nepřečte, appka
+  ukáže jako odkaz na web restaurace.
+- **Když se web restaurace změní:** v logu droplu bude u podniku `none`
+  nebo `error` — upravit příslušnou čtečku (`parseKralovicky*`,
+  `parseHugo*`, `parseTovarnaText`).
