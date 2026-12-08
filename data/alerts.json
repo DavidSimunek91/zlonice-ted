@@ -1,20 +1,7 @@
 {
   "status": "ok",
-  "updated": "2026-12-08T10:20:06.058Z",
-  "sourceFile": "alert_cap_50_070904.xml",
-  "hasActive": true,
-  "alerts": [
-    {
-      "event": "Kluzké povrchy",
-      "eventEn": "Moderate Impact of Slippery Roads",
-      "severity": "Moderate",
-      "urgency": "Immediate",
-      "certainty": "Likely",
-      "headline": null,
-      "headlineEn": null,
-      "onset": "2026-12-07T10:02:28+01:00",
-      "expires": "2026-12-09T00:00:00+01:00",
-      "web": "https://vystrahy-cr.chmi.cz/"
-    }
-  ]
+  "updated": "2026-12-08T10:40:09.324Z",
+  "sourceFile": "alert_cap_50_081035.xml",
+  "hasActive": false,
+  "alerts": []
 }
