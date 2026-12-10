@@ -1,7 +1,17 @@
 {
   "status": "ok",
-  "updated": "2026-12-09T06:07:03.023Z",
+  "updated": "2026-12-10T06:07:02.787Z",
   "items": [
+    {
+      "id": 1273,
+      "title": "Svolání zastupitelstva,  Program 2. zasedání ZMZ",
+      "link": "https://www.zlonice.cz/uredni-deska?id=1273&action=detail",
+      "pubDate": "2026-12-09T22:05:49.000Z",
+      "type": "other",
+      "summary": null,
+      "note": "Viz. přílohy",
+      "fileUrl": "https://www.zlonice.cz/file.php?oid=14165780"
+    },
     {
       "id": 1272,
       "title": "„Rodinný dům Zlonice parc. č. 246/5“",
@@ -99,16 +109,6 @@
       "id": 1264,
       "title": "„Novostavba RD na p.č. 274/13 v k. ú. Lisovice“",
       "link": "https://www.zlonice.cz/uredni-deska?id=1264&action=detail",
-      "pubDate": "2026-11-01T23:00:00.000Z",
-      "type": "other",
-      "summary": null,
-      "note": "„ Novostavba RD na p.č. 274/13 v k. ú. Lisovice “",
-      "fileUrl": "https://www.zlonice.cz/file.php?oid=14026912"
-    },
-    {
-      "id": 1263,
-      "title": "„Novostavba RD na p.č. 274/13 v k. ú. Lisovice“",
-      "link": "https://www.zlonice.cz/uredni-deska?id=1263&action=detail",
       "pubDate": "2026-11-01T23:00:00.000Z",
       "type": "other",
       "summary": null,
