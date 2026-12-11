@@ -1,21 +1,9 @@
 {
   "status": "ok",
-  "updated": "2026-12-11T05:50:08.677Z",
+  "updated": "2026-12-11T06:10:05.345Z",
   "sourceFile": "alert_cap_50_101004.xml",
   "hasActive": true,
   "alerts": [
-    {
-      "event": "Silný vítr",
-      "eventEn": "Moderate Wind Related Impact",
-      "severity": "Moderate",
-      "urgency": "Future",
-      "certainty": "Likely",
-      "headline": null,
-      "headlineEn": null,
-      "onset": "2026-12-11T01:00:00+01:00",
-      "expires": "2026-12-11T07:00:00+01:00",
-      "web": "https://vystrahy-cr.chmi.cz/"
-    },
     {
       "event": "Kluzké povrchy",
       "eventEn": "Moderate Impact of Slippery Roads",
