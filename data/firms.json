@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updated": "2026-12-14T20:21:44.112Z",
+  "updated": "2026-12-15T23:59:29.605Z",
   "active": [
     {
       "czNace2008": [
@@ -3161,13 +3161,6 @@
       ],
       "datumVzniku": "1996-04-17",
       "obchodniJmeno": "Tomáš Gering"
-    },
-    {
-      "czNace2008": [
-        "461"
-      ],
-      "datumVzniku": "1996-08-12",
-      "obchodniJmeno": "Ing. Boris Hučko, CSc."
     },
     {
       "czNace2008": [
