@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updated": "2026-12-17T10:44:44.540Z",
+  "updated": "2026-12-18T10:16:59.736Z",
   "active": [
     {
       "czNace2008": [
@@ -3003,16 +3003,6 @@
       ],
       "datumVzniku": "1994-06-23",
       "obchodniJmeno": "Pavel Voráček"
-    },
-    {
-      "czNace2008": [
-        "471",
-        "73110",
-        "74100",
-        "90020"
-      ],
-      "datumVzniku": "1994-11-21",
-      "obchodniJmeno": "Miroslav Strnad"
     },
     {
       "czNace2008": [
