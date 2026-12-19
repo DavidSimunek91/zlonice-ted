@@ -1,7 +1,57 @@
 {
   "status": "ok",
-  "updated": "2026-12-18T06:07:04.511Z",
+  "updated": "2026-12-19T06:07:10.007Z",
   "items": [
+    {
+      "id": 1279,
+      "title": "Schválený střednědobý výhled VSOSO",
+      "link": "https://www.zlonice.cz/uredni-deska?id=1279&action=detail",
+      "pubDate": "2026-12-17T23:00:00.000Z",
+      "type": "other",
+      "summary": null,
+      "note": "XXXXXX org2 Název XXXXXXXXXXXXX Pitná voda CELKEM Celkem rok 2027 rok 2028 rok 2029 27…",
+      "fileUrl": "https://www.zlonice.cz/file.php?oid=14204483"
+    },
+    {
+      "id": 1278,
+      "title": "Schválený rozpočet na rok 2027",
+      "link": "https://www.zlonice.cz/uredni-deska?id=1278&action=detail",
+      "pubDate": "2026-12-17T23:00:00.000Z",
+      "type": "other",
+      "summary": null,
+      "note": "PŘÍJMY Par Pol Nst Zdr Uz org1 2310 org2 Název Kč Pitná voda Z toho…",
+      "fileUrl": "https://www.zlonice.cz/file.php?oid=14204481"
+    },
+    {
+      "id": 1276,
+      "title": "Dražební vyhláška - 5.1.2027",
+      "link": "https://www.zlonice.cz/uredni-deska?id=1276&action=detail",
+      "pubDate": "2026-12-17T23:00:00.000Z",
+      "type": "other",
+      "summary": null,
+      "note": "USNESENÍ o nařízení elektronické dražby Mgr. Patrik Steiner, soudní exekutor, Exekutorský úřad Praha - východ,…",
+      "fileUrl": "https://www.zlonice.cz/file.php?oid=14204478"
+    },
+    {
+      "id": 1275,
+      "title": "Vyhlášení platnosti katastrálního operátu",
+      "link": "https://www.zlonice.cz/uredni-deska?id=1275&action=detail",
+      "pubDate": "2026-12-17T23:00:00.000Z",
+      "type": "other",
+      "summary": null,
+      "note": "Katastrální úřad pro Středočeský kraj, Katastrální pracoviště Slaný Netovická 376, 274 01 Slaný tel.: 312522312,…",
+      "fileUrl": "https://www.zlonice.cz/file.php?oid=14204474"
+    },
+    {
+      "id": 1274,
+      "title": "Obecně závazná vyhláška č. 5/2026",
+      "link": "https://www.zlonice.cz/uredni-deska?id=1274&action=detail",
+      "pubDate": "2026-12-17T23:00:00.000Z",
+      "type": "other",
+      "summary": null,
+      "note": "Obecně závazná vyhláška městyse Zlonice č. 5/2026, kterou se mění obecně závazná vyhláška č. 3/2024,…",
+      "fileUrl": "https://www.zlonice.cz/file.php?oid=14204472"
+    },
     {
       "id": 1273,
       "title": "Svolání zastupitelstva,  Program 2. zasedání ZMZ",
@@ -51,69 +101,6 @@
       "summary": null,
       "note": "Návrh střednědobého výhledu rozpočtu Datum sestavení:30.11.2026 Období: 2027 až 2029 Příjmy Par Pol org1 org2…",
       "fileUrl": "https://www.zlonice.cz/file.php?oid=14120976"
-    },
-    {
-      "id": 1268,
-      "title": "Návrh rozpočtu na rok 2027",
-      "link": "https://www.zlonice.cz/uredni-deska?id=1268&action=detail",
-      "pubDate": "2026-11-29T23:00:00.000Z",
-      "type": "other",
-      "summary": null,
-      "note": "Návrh rozpisu rozpočtu roku 2027 Par Pol org1 Příjmy 2310 2321 3314 3319 3519 3519…",
-      "fileUrl": "https://www.zlonice.cz/file.php?oid=14120935"
-    },
-    {
-      "id": 1267,
-      "title": "VSOSO - Rozpočtové opatření č. 1/2026",
-      "link": "https://www.zlonice.cz/uredni-deska?id=1267&action=detail",
-      "pubDate": "2026-11-26T23:00:00.000Z",
-      "type": "rozpocet",
-      "summary": {
-        "prijmy": {
-          "before": "0 Kč",
-          "after": "1 031 000 Kč",
-          "change": "+1 031 000 Kč",
-          "direction": "up"
-        },
-        "vydaje": {
-          "before": "11 108 000 Kč",
-          "after": "15 132 000 Kč",
-          "change": "+4 024 000 Kč",
-          "direction": "up"
-        }
-      },
-      "note": null,
-      "fileUrl": "https://www.zlonice.cz/file.php?oid=14113831"
-    },
-    {
-      "id": 1266,
-      "title": "Dobíjecí stanice Beřovice Golf na pozemku parcela č.29/1, 645, 644, 837 k. ú. Beřovice",
-      "link": "https://www.zlonice.cz/uredni-deska?id=1266&action=detail",
-      "pubDate": "2026-11-11T23:00:00.000Z",
-      "type": "other",
-      "summary": null,
-      "note": "ROZHODNUTÍ POVOLENÍ STAVBY Výroková část: Úřad Městyse Zlonice – stavební úřad, příslušný podle ustanovení §…",
-      "fileUrl": "https://www.zlonice.cz/file.php?oid=14066140"
-    },
-    {
-      "id": 1265,
-      "title": "„Novostavba RD na p.č. 274/14 v k. ú. Lisovice“",
-      "link": "https://www.zlonice.cz/uredni-deska?id=1265&action=detail",
-      "pubDate": "2026-11-01T23:00:00.000Z",
-      "type": "other",
-      "summary": null,
-      "note": "„ Novostavba RD na p.č. 274/14 v k. ú. Lisovice “",
-      "fileUrl": "https://www.zlonice.cz/file.php?oid=14027189"
-    },
-    {
-      "id": 1264,
-      "title": "„Novostavba RD na p.č. 274/13 v k. ú. Lisovice“",
-      "link": "https://www.zlonice.cz/uredni-deska?id=1264&action=detail",
-      "pubDate": "2026-11-01T23:00:00.000Z",
-      "type": "other",
-      "summary": null,
-      "note": "„ Novostavba RD na p.č. 274/13 v k. ú. Lisovice “",
-      "fileUrl": "https://www.zlonice.cz/file.php?oid=14026912"
     }
   ]
 }
