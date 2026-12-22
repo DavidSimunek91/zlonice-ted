@@ -1,7 +1,50 @@
 {
   "status": "ok",
-  "updated": "2026-12-21T06:07:03.776Z",
+  "updated": "2026-12-22T06:07:51.602Z",
   "items": [
+    {
+      "id": 1282,
+      "title": "Schválený střednědobý výhled rozpočtu na roky 2027-2029",
+      "link": "https://www.zlonice.cz/uredni-deska?id=1282&action=detail",
+      "pubDate": "2026-12-21T08:42:01.000Z",
+      "type": "other",
+      "summary": null,
+      "note": "ct \"0 \"4 S 'jods SITv © POAX Waue1Boid oueAoJe1dz 0904n Z'ST'T POJM 00'0 00'0…",
+      "fileUrl": "https://www.zlonice.cz/file.php?oid=14209934"
+    },
+    {
+      "id": 1281,
+      "title": "Schválený rozpočet městyse Zlonice na rok 2027",
+      "link": "https://www.zlonice.cz/uredni-deska?id=1281&action=detail",
+      "pubDate": "2026-12-20T23:00:00.000Z",
+      "type": "other",
+      "summary": null,
+      "note": "PŘÍJMY Par | Pol Nst Zdr | Uz org1 org2 Název Kč Z toho XXXX…",
+      "fileUrl": "https://www.zlonice.cz/file.php?oid=14209849"
+    },
+    {
+      "id": 1280,
+      "title": "Rozpočtové opatření č. 4/2026",
+      "link": "https://www.zlonice.cz/uredni-deska?id=1280&action=detail",
+      "pubDate": "2026-12-20T23:00:00.000Z",
+      "type": "rozpocet",
+      "summary": {
+        "prijmy": {
+          "before": "50 618 000 Kč",
+          "after": "56 768 062,09 Kč",
+          "change": "+6 150 062,09 Kč",
+          "direction": "up"
+        },
+        "vydaje": {
+          "before": "29 577 500 Kč",
+          "after": "35 727 562,09 Kč",
+          "change": "+6 150 062,09 Kč",
+          "direction": "up"
+        }
+      },
+      "note": null,
+      "fileUrl": "https://www.zlonice.cz/file.php?oid=14209600"
+    },
     {
       "id": 1279,
       "title": "Schválený střednědobý výhled VSOSO",
@@ -71,36 +114,6 @@
       "summary": null,
       "note": "Nová položka na úřední desce, ke stažení 1 přílohu.",
       "fileUrl": "https://www.zlonice.cz/file.php?oid=14130913"
-    },
-    {
-      "id": 1271,
-      "title": "„Stavební úpravy, nástavba a půdní vestavba RD č.p. 12, k.ú. Jarpice“",
-      "link": "https://www.zlonice.cz/uredni-deska?id=1271&action=detail",
-      "pubDate": "2026-11-30T23:00:00.000Z",
-      "type": "other",
-      "summary": null,
-      "note": "Nová položka na úřední desce, ke stažení 1 přílohu.",
-      "fileUrl": "https://www.zlonice.cz/file.php?oid=14127020"
-    },
-    {
-      "id": 1270,
-      "title": "Výběrové řízení - matrikářka",
-      "link": "https://www.zlonice.cz/uredni-deska?id=1270&action=detail",
-      "pubDate": "2026-11-29T23:00:00.000Z",
-      "type": "other",
-      "summary": null,
-      "note": "zastoupený starostou městyse v souladu se zákonem č. 312/2002 Sb., o úřednících územních samosprávných celků…",
-      "fileUrl": "https://www.zlonice.cz/file.php?oid=14120987"
-    },
-    {
-      "id": 1269,
-      "title": "Střednědobý výhled rozpočtu na roky 2027-2029",
-      "link": "https://www.zlonice.cz/uredni-deska?id=1269&action=detail",
-      "pubDate": "2026-11-29T23:00:00.000Z",
-      "type": "other",
-      "summary": null,
-      "note": "Návrh střednědobého výhledu rozpočtu Datum sestavení:30.11.2026 Období: 2027 až 2029 Příjmy Par Pol org1 org2…",
-      "fileUrl": "https://www.zlonice.cz/file.php?oid=14120976"
     }
   ]
 }
