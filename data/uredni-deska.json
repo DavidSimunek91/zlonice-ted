@@ -1,7 +1,17 @@
 {
   "status": "ok",
-  "updated": "2026-12-28T06:07:03.617Z",
+  "updated": "2026-12-29T06:07:04.464Z",
   "items": [
+    {
+      "id": 1284,
+      "title": "stavební záměr: „Stavební úpravy RD Páleček 31, Klobuky“",
+      "link": "https://www.zlonice.cz/uredni-deska?id=1284&action=detail",
+      "pubDate": "2026-12-27T23:00:00.000Z",
+      "type": "other",
+      "summary": null,
+      "note": "ROZHODNUTÍ POVOLENÍ STAVBY Výroková část: Úřad Městyse Zlonice – stavební úřad, příslušný podle ustanovení §…",
+      "fileUrl": "https://www.zlonice.cz/file.php?oid=14233734"
+    },
     {
       "id": 1283,
       "title": "Aukční vyhláška Drnov, pozemek st. č. 45, součástí je stavba čp. 11, žádost o vyvěšení textu aukční vyhlášky",
@@ -104,16 +114,6 @@
       "summary": null,
       "note": "Obecně závazná vyhláška městyse Zlonice č. 5/2026, kterou se mění obecně závazná vyhláška č. 3/2024,…",
       "fileUrl": "https://www.zlonice.cz/file.php?oid=14204472"
-    },
-    {
-      "id": 1273,
-      "title": "Svolání zastupitelstva,  Program 2. zasedání ZMZ",
-      "link": "https://www.zlonice.cz/uredni-deska?id=1273&action=detail",
-      "pubDate": "2026-12-09T22:05:49.000Z",
-      "type": "other",
-      "summary": null,
-      "note": "Viz. přílohy",
-      "fileUrl": "https://www.zlonice.cz/file.php?oid=14165780"
     }
   ]
 }
