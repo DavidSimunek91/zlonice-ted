@@ -1,1 +1,1 @@
-{"status":"ok","updated":"2027-01-01T20:45:06.889Z","byTrip":{"590_384_261205":{"isCanceled":false,"isAtStop":false,"delayAvailable":true,"delayMinutes":1,"delaySeconds":73,"scheduled":"2027-01-01T22:13:00+01:00","predicted":"2027-01-01T22:14:13+01:00"}}}
+{"status":"ok","updated":"2027-01-01T20:50:02.351Z","byTrip":{"590_384_261205":{"isCanceled":false,"isAtStop":false,"delayAvailable":true,"delayMinutes":1,"delaySeconds":114,"scheduled":"2027-01-01T22:13:00+01:00","predicted":"2027-01-01T22:14:54+01:00"}}}
