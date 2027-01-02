@@ -1,18 +1,18 @@
 {
   "status": "ok",
-  "updated": "2027-01-02T09:10:07.387Z",
-  "sourceFile": "alert_cap_50_010954.xml",
+  "updated": "2027-01-02T09:20:07.403Z",
+  "sourceFile": "alert_cap_50_020916.xml",
   "hasActive": true,
   "alerts": [
     {
       "event": "Silný vítr",
       "eventEn": "Moderate Wind Related Impact",
       "severity": "Moderate",
-      "urgency": "Future",
+      "urgency": "Immediate",
       "certainty": "Likely",
       "headline": null,
       "headlineEn": null,
-      "onset": "2027-01-01T19:00:00+01:00",
+      "onset": "2027-01-02T10:12:28+01:00",
       "expires": "2027-01-02T13:00:00+01:00",
       "web": "https://vystrahy-cr.chmi.cz/"
     }
